@@ -1,27 +1,27 @@
 {
   "id": "frog",
   "model": "Frog09.glb",
-  "source": "Nomgar Clash (Moku, approved IP) Frog09.glb, exported from the game's Unity data by Tools/rea-lab/scripts/unity_to_glb.py (see Tools/rea-lab/data/nomgar/glb/CHARACTERS.md). Copied with textures re-encoded as WebP q90 by tools/art/webp_glbs.mjs (Ruben 2026-10-26); geometry, skins, clips unchanged.",
+  "source": "Reskin 2026-12-17 (Rimetoad, commit 5c134b1): Tripo model fitted onto the old Nomgar Clash (Moku, approved IP) Frog09.glb rig, bone names + clips kept (the skin is now 14 joints; the old file had a 1-joint face skin + a 69-joint body skin). NOT a copy of the Nomgar export any more (listed in tools/art/reskin_glbs.mjs RESKIN_GLBS); JPEG textures.",
   "facingDeg": 0,
   "moveRate": 1,
-  "height": 0.6234,
+  "height": 0.6227,
   "footprint": {
     "x": [
-      -0.1925,
-      0.21
+      -0.2013,
+      0.2171
     ],
     "z": [
-      -0.2067,
-      0.1521
+      -0.2355,
+      0.1803
     ]
   },
   "outline": {
     "color": "#1b1410",
     "inked": [
-      "_Outlined"
+      "Face01"
     ]
   },
   "clips": "picked by glTF animation extras.states (Idle/Move/Attack/Damage/Die), never by name; baked at load by src/render/skinBake.ts",
-  "role": "enemy frog (W4 snow strong swarm, throws later)",
-  "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height. Humanoid retarget clips (KI_*, HumanM@*); Face01 mesh (1 joint) gets no ink. Skill = ThrowWeapon04."
+  "role": "Rimetoad (reskin of frog); enemy frog (W4 snow strong swarm, throws later)",
+  "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height. Humanoid retarget clips (KI_*, HumanM@*). Reskin: the whole body is ONE mesh Face01_B, material Face01 (the old face names), so outline.inked = Face01. Skill = ThrowWeapon04."
 }

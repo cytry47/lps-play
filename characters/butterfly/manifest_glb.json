@@ -1,18 +1,18 @@
 {
   "id": "butterfly",
   "model": "Cute_Butterfly_A.glb",
-  "source": "Nomgar Clash (Moku, approved IP) Cute_Butterfly_A.glb, exported from the game's Unity data by Tools/rea-lab/scripts/unity_to_glb.py (see Tools/rea-lab/data/nomgar/glb/CHARACTERS.md). Copied unchanged.",
+  "source": "Reskin 2026-12-17 (Thornmoth, commit 5c134b1): Tripo model fitted onto the old Nomgar Clash (Moku, approved IP) Cute_Butterfly_A.glb rig, bone names + clips kept. NOT a copy of the Nomgar export any more (listed in tools/art/reskin_glbs.mjs RESKIN_GLBS); JPEG textures.",
   "facingDeg": 0,
   "moveRate": 1,
-  "height": 0.4885,
+  "height": 0.489,
   "footprint": {
     "x": [
-      -0.3198,
-      0.3198
+      -0.3172,
+      0.3164
     ],
     "z": [
-      -0.2192,
-      0.1119
+      -0.1516,
+      0.0437
     ]
   },
   "outline": {
@@ -22,6 +22,6 @@
     ]
   },
   "clips": "picked by glTF animation extras.states (Idle/Move/Attack/Damage/Die), never by name; baked at load by src/render/skinBake.ts",
-  "role": "enemy butterfly (W1 forest add, fast flyer)",
+  "role": "Thornmoth (reskin of butterfly); enemy butterfly (W1 forest add, fast flyer)",
   "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height. ENEMY_VISUALS draws it hovering (render-only offset; no sim flyer yet)."
 }

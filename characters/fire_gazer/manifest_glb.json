@@ -1,18 +1,18 @@
 {
   "id": "fire_gazer",
   "model": "Fire_Gazer_A.glb",
-  "source": "Nomgar Clash (Moku, approved IP) Fire_Gazer_A.glb, exported from the game's Unity data by Tools/rea-lab/scripts/unity_to_glb.py (see Tools/rea-lab/data/nomgar/glb/CHARACTERS.md). Copied unchanged.",
+  "source": "Reskin 2026-12-17 (Magma Seer, commit 5c134b1): Tripo model fitted onto the old Nomgar Clash (Moku, approved IP) Fire_Gazer_A.glb rig, bone names + clips kept. NOT a copy of the Nomgar export any more (listed in tools/art/reskin_glbs.mjs RESKIN_GLBS); JPEG textures.",
   "facingDeg": 0,
   "moveRate": 1,
-  "height": 0.4029,
+  "height": 0.4037,
   "footprint": {
     "x": [
-      -0.1462,
-      0.1463
+      -0.1636,
+      0.1634
     ],
     "z": [
-      -0.146,
-      0.1464
+      -0.1536,
+      0.154
     ]
   },
   "outline": {
@@ -22,6 +22,6 @@
     ]
   },
   "clips": "picked by glTF animation extras.states (Idle/Move/Attack/Damage/Die), never by name; baked at load by src/render/skinBake.ts",
-  "role": "enemy fire_gazer (W2 volcano)",
+  "role": "Magma Seer (reskin of fire_gazer); enemy fire_gazer (W2 volcano)",
   "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height. Floating fire blob (rest floor 0.137 above the origin). Attack clip = the later fireball shot."
 }

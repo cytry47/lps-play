@@ -1,18 +1,18 @@
 {
   "id": "eggpo",
   "model": "Eggpo_C.glb",
-  "source": "Nomgar Clash (Moku, approved IP) Eggpo_C.glb, exported from the game's Unity data by Tools/rea-lab/scripts/unity_to_glb.py (see Tools/rea-lab/data/nomgar/glb/CHARACTERS.md). Copied unchanged.",
+  "source": "Reskin 2026-12-17 (Rotyolk, commit 5c134b1): Tripo model fitted onto the old Nomgar Clash (Moku, approved IP) Eggpo_C.glb rig, bone names + clips kept. NOT a copy of the Nomgar export any more (listed in tools/art/reskin_glbs.mjs RESKIN_GLBS); JPEG textures.",
   "facingDeg": 0,
   "moveRate": 1,
-  "height": 0.5496,
+  "height": 0.5531,
   "footprint": {
     "x": [
-      -0.2857,
-      0.2857
+      -0.2751,
+      0.2722
     ],
     "z": [
-      -0.1933,
-      0.2959
+      -0.1522,
+      0.2588
     ]
   },
   "outline": {
@@ -22,6 +22,6 @@
     ]
   },
   "clips": "picked by glTF animation extras.states (Idle/Move/Attack/Damage/Die), never by name; baked at load by src/render/skinBake.ts",
-  "role": "enemy eggpo (W3 graveyard tank)",
+  "role": "Rotyolk (reskin of eggpo); enemy eggpo (W3 graveyard tank)",
   "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height."
 }

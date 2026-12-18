@@ -1,18 +1,18 @@
 {
   "id": "chibi_cat",
   "model": "Chibi_Cat_02.glb",
-  "source": "Nomgar Clash (Moku, approved IP) Chibi_Cat_02.glb, exported from the game's Unity data by Tools/rea-lab/scripts/unity_to_glb.py (see Tools/rea-lab/data/nomgar/glb/CHARACTERS.md). Copied unchanged.",
+  "source": "Reskin 2026-12-17 (Hoarfang, commit 5c134b1): Tripo model fitted onto the old Nomgar Clash (Moku, approved IP) Chibi_Cat_02.glb rig, bone names + clips kept. NOT a copy of the Nomgar export any more (listed in tools/art/reskin_glbs.mjs RESKIN_GLBS); JPEG textures.",
   "facingDeg": 0,
   "moveRate": 1,
-  "height": 1.6543,
+  "height": 1.6579,
   "footprint": {
     "x": [
-      -0.4914,
-      0.4972
+      -0.6701,
+      0.6616
     ],
     "z": [
-      -0.6215,
-      0.449
+      -0.5473,
+      0.3747
     ]
   },
   "outline": {
@@ -22,6 +22,6 @@
     ]
   },
   "clips": "picked by glTF animation extras.states (Idle/Move/Attack/Damage/Die), never by name; baked at load by src/render/skinBake.ts",
-  "role": "enemy chibi_cat (W4 snow melee, kick later)",
-  "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height. Humanoid retarget clips; one mesh with 2 primitives (body + face M_Chibi_Emo_26, no ink)."
+  "role": "Hoarfang (reskin of chibi_cat); enemy chibi_cat (W4 snow melee, kick later)",
+  "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (bakeSkins in node, same as __mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height. Humanoid retarget clips; one mesh, one primitive since the reskin (the old face primitive M_Chibi_Emo_26 is gone)."
 }

@@ -1,18 +1,18 @@
 {
   "id": "brawnhide",
   "model": "Muscle_Pig.glb",
-  "source": "Nomgar Clash (Moku, approved IP) Muscle_Pig.glb, exported from the game's Unity data by Tools/rea-lab/scripts/unity_to_glb.py (see Tools/rea-lab/data/nomgar/glb/CHARACTERS.md). Copied unchanged.",
+  "source": "Reskin 2026-12-17 (Thornhusk, commit 5c134b1): Tripo model fitted onto the old Nomgar Clash (Moku, approved IP) Muscle_Pig.glb rig, bone names + clips kept. NOT a copy of the Nomgar export any more (listed in tools/art/reskin_glbs.mjs RESKIN_GLBS); JPEG textures.",
   "facingDeg": 0,
   "moveRate": 1,
-  "height": 1.826,
+  "height": 1.8187,
   "footprint": {
     "x": [
-      -0.3837,
-      0.3612
+      -0.4271,
+      0.4148
     ],
     "z": [
-      -0.3444,
-      0.2752
+      -0.3217,
+      0.2786
     ]
   },
   "outline": {
@@ -22,6 +22,6 @@
     ]
   },
   "clips": "picked by glTF animation extras.states (Idle/Move/Attack/Damage/Die), never by name; baked at load by src/render/skinBake.ts",
-  "role": "enemy brawnhide",
+  "role": "Thornhusk (reskin of brawnhide); enemy brawnhide",
   "note": "height/footprint = rest pose (Idle frame 0) in model units, measured by the bake (__mb.enemyInfo()); tuning radius = sqrt(half-width x half-depth) at the tuning height."
 }
